@@ -63,10 +63,11 @@ settings:
 vars:
   owner: "@sondresjolyst"
   release_reviewers: sondresjolyst   # comma separated users or org/team slugs
+  release_review_runs_on: ubuntu-latest   # runner label for release-review
 
-# repo_vars:           # per-repo overrides of vars
-#   my-repo:
-#     release_reviewers: someone,my-org/my-team
+repo_vars:             # per-repo overrides of vars
+  treeclicker:
+    release_review_runs_on: tumo-runner   # private repo, self-hosted runner
 
 # repos_include: []   # only these repos (empty = all)
 # repos_exclude: []   # skip these repos
